@@ -4,12 +4,12 @@ dependencies:
   version: 0.4.0
 - name: onecx-search-config-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.159
+  version: 0.0.0-rc.160
 - name: onecx-search-config-bff
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.129
 - name: onecx-search-config-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.89
-digest: sha256:bdf2dd53a0f7cb7078e62cae104f31863eab47dfcbdce54b2c11e73701f8a199
-generated: "2026-12-03T17:07:47.280666885Z"
+digest: sha256:6a0cb3591040795e966cc1076931caa81dbfddcb1f2c5034ba105cd4de1b7d92
+generated: "2026-12-03T17:13:58.145768537Z"
