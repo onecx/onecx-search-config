@@ -10,6 +10,6 @@ dependencies:
   version: 0.0.0-rc.131
 - name: onecx-search-config-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.91
-digest: sha256:d0b4472f08e3d2be3bb6c5580f076783fd61205fdf4cc432fe050ab30032c8da
-generated: "2026-12-15T06:20:42.324968898Z"
+  version: 0.0.0-rc.92
+digest: sha256:ae6544ea2b507f929e2cb7e7e12596441a4104afc1d2652b303e79322a3ab627
+generated: "2026-12-16T13:25:07.139421995Z"
